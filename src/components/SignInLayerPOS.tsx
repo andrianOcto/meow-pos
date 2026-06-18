@@ -60,7 +60,7 @@ const SignInLayerPOS = () => {
                                         id='remeber'
                                     />
                                     <label className='form-check-label' htmlFor='remeber'>
-                                        Remember me{" "}
+                                        Remember me
                                     </label>
                                 </div>
                                 <Link to='#' className='text-primary-600 fw-medium'>
@@ -71,9 +71,8 @@ const SignInLayerPOS = () => {
                         <button
                             type='submit'
                             onClick={() => navigate('/meow/store')}
-                            className='btn btn-primary text-sm btn-sm px-12 py-16 w-100 radius-12 mt-32'
+                            className='meow-btn-submit'
                         >
-                            {""}
                             Sign In
                         </button>
                         <div className='mt-32 center-border-horizontal text-center'>
@@ -103,7 +102,7 @@ const SignInLayerPOS = () => {
                         </div>
                         <div className='mt-32 text-center text-sm'>
                             <p className='mb-0'>
-                                Don’t have an account?{" "}
+                                Don’t have an account?
                                 <Link to='/meow/sign-up' className='text-primary-600 fw-semibold'>
                                     Sign Up
                                 </Link>

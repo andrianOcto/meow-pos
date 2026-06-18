@@ -81,7 +81,7 @@ const SignUpLayerPOS = () => {
                                         By creating an account means you agree to the
                                         <Link to='#' className='text-primary-600 fw-semibold'>
                                             Terms &amp; Conditions
-                                        </Link>{" "}
+                                        </Link>
                                         and our
                                         <Link to='#' className='text-primary-600 fw-semibold'>
                                             Privacy Policy
@@ -93,9 +93,8 @@ const SignUpLayerPOS = () => {
                         <button
                             type='submit'
                             onClick={() => navigate('/meow/sign-in')}
-                            className='btn btn-primary text-sm btn-sm px-12 py-16 w-100 radius-12 mt-32'
+                            className='meow-btn-submit'
                         >
-                            {" "}
                             Sign Up
                         </button>
                         <div className='mt-32 center-border-horizontal text-center'>
@@ -125,7 +124,7 @@ const SignUpLayerPOS = () => {
                         </div>
                         <div className='mt-32 text-center text-sm'>
                             <p className='mb-0'>
-                                Already have an account?{" "}
+                                Already have an account?
                                 <Link to='/meow/sign-in' className='text-primary-600 fw-semibold'>
                                     Sign In
                                 </Link>

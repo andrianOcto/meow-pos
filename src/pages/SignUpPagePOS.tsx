@@ -2,9 +2,7 @@ import SignUpLayerPOS from "../components/SignUpLayerPOS";
 
 const SignUpPagePOS = () => {
     return (
-        <>
-            <SignUpLayerPOS />
-        </>
+        <SignUpLayerPOS />
     );
 };
 
