@@ -95,6 +95,7 @@ import ComingSoonPage from "./pages/ComingSoonPage";
 import AccessDeniedPage from "./pages/AccessDeniedPage";
 import MaintenancePage from "./pages/MaintenancePage";
 import BlankPagePage from "./pages/BlankPagePage";
+import MeowPosPage from "./pages/MeowPosPage";
 
 function App() {
   return (
@@ -169,6 +170,12 @@ function App() {
         <Route path='/language' element={<LanguagePage />} />
         <Route path='/line-chart' element={<LineChartPage />} />
         <Route path='/list' element={<ListPage />} />
+        <Route path='/blank-page' element={<BlankPagePage />} />
+
+        {/* MEOW POS — Custom Cashier */}
+        <Route path='/meow-pos' element={<MeowPosPage />} />
+        <Route path='/meow-pos/cashier' element={<MeowPosPage />} />
+
         <Route
           path='/marketplace-details'
           element={<MarketplaceDetailsPage />}
